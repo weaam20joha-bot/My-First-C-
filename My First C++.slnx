@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="My First C++/My First C++.vcxproj" Id="d1a39aca-b5c6-4453-955e-c3ef3198c40c" />
+</Solution>
